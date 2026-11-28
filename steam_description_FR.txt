@@ -8,6 +8,8 @@ Ce mod s'adresse avant tout aux joueurs utilisant la version française de Crusa
 
 Lorsque c'est possible, les corrections sont appliquées aux textes plutôt qu'aux éléments d'interface, afin de conserver une compatibilité maximale avec les autres mods. En cas de doute, mettez ce mod tout en haut dans l'ordre de chargement
 
+Le mod peut être ajouté ou retiré en cours de partie sans problème
+
 Les bugs sont remontés en parallèle à Paradox, à chaque mise à jour les corrections éventuelles faites en vanilla sont retirées du mod
 
 [h2]Interface[/h2]
