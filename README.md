@@ -12,11 +12,11 @@ Le détail des corrections pour être trouvé dans *steam_description_FR.txt*
 
 ![Paramètres des messages avant et après correction](screenshots/screenshot1.jpg)
 
+![Nom des routes commerciales avant et après correction](screenshots/route_commerce.jpg)
+
 ![Revendications avant et après correction](screenshots/screenshot2.jpg)
 
 ![Rites religieux avant et après correction](screenshots/screenshot3.jpg)
-
-![Emblèmes des pays ecclésiastiques avant et après correction](screenshots/screenshot4.jpg)
 
 ![Liste des agents potentiels avant et après correction](screenshots/screenshot5.jpg)
 
