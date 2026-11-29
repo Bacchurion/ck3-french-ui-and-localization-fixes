@@ -59,3 +59,6 @@
 
  # Reformulation titre
  gdp_trade_good_flavor.1011.t: "Le prix [tgf_good.Custom('FR_De_TradeGood')]"
+
+ # Retrait déterminant
+ court_chaplain_task.0311.opening: "En quelques mois, [councillor.Custom('FR_le_Char_Pi')][councillor.GetTitledFirstName], [councillor.GetCouncilTitle|l] [councillor_liege.Custom('FR_du_Char_Pi')][councillor_liege.GetTitledFirstName], a réuni de faux contrats et des histoires inventées de toutes pièces."
