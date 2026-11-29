@@ -45,3 +45,11 @@ study_faith_interaction.accept.study_faith_ask_directly: "[recipient.Custom('FR_
 
 # Double "la"
 action_assign_trader_desc: "[route.GetName] n’a pas de [trader|El] ; vous devez en désigner un.\n\n$action_assign_trader_help$"
+
+################### Papier
+
+# Du <titre> => De <titre>
+republic_event.0050.desc: "L’assemblée de [title.GetName] m’a élu[new_holder.Custom('FR_E')] au sein de cette auguste institution en tant que [new_holder.GetTitleAsNameNoTooltip|l] [new_holder.Custom('GetRepublicTermLength')]."
+
+# Majuscule
+great_holy_war.0015.b: "[scoped_pope.GetFaith.WarGodName|U] est vraiment miséricordieux !"
