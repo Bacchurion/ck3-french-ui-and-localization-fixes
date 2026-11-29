@@ -11,6 +11,9 @@ msg_governor_candidate_promoted_leading: "[GetPlayer.Custom2('RelationToMeShort'
 # De la la <route commerciale>
 msg_trade_route_income_changed.desc: "Revenu de [trade_route.GetName|lV] $INCOME_CHANGE$$CAUSES$"
 
+# Le assassinat => Le complot assassinat
+msg_scheme_abandoned_desc: "Le complot $SCHEME_NAME|Vl$ contre [CHARACTER.Custom('FR_le_Char_U_P')][CHARACTER.GetUINameNoTooltip] a été abandonné"
+
 ################### Toast
 
 # Fix "vous  renvoyé XXX"
