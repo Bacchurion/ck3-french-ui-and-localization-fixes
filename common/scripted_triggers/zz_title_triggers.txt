@@ -58,6 +58,9 @@ title_is_archbishop = {
 
     # Aucun pouvoir territorial donnant un préfixe.
     title_is_prince_or_duke_archbishop = no
+
+    # Prince a la priorité sur le titre d’archevêque
+    is_prince_or_princess = no
 }
 
 # Évèque / Évèchesse
