@@ -139,6 +139,11 @@
  # Fix mise en forme
  RITE_VIEW_THEIR_VIEW: "Ils nous considèrent comme #medium [Rite.GetRelationNameTo( GetPlayer.GetRite )|l]#L #V #medium s#!#!#!#!"
 
+ ################### République
+
+ # De administration -> d'administration
+ MRW_CHANGE_LAW_TT: "#T Changer d'[GuiLawGroup.GetLawGroup.GetName|l]#!"
+
  ################### Situations
 
  # fix "de la hégémonie de XXX"
