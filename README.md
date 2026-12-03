@@ -16,6 +16,8 @@ Le détail des corrections pour être trouvé dans *steam_description_FR.txt*
 
 ![Revendications avant et après correction](screenshots/screenshot2.jpg)
 
+![Liste des concurrents commerciaux](screenshots/concurrents_commerciaux.jpg)
+
 ![Liste des agents potentiels avant et après correction](screenshots/screenshot5.jpg)
 
 ![Intentions de couronnement avant et après correction](screenshots/screenshot6.jpg)
