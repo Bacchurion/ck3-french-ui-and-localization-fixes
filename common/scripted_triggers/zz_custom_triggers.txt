@@ -8,7 +8,7 @@
 
 # Scope : le parent souverain ; PREV = l'enfant.
 # Reproduit les flavorizations special = ruler_child de vanilla (common/flavorization).
-# MAJ PATCH/DLC : basé sur vanilla 1.20.1.2. À chaque mise à jour, relister les entrées
+# MAJ PATCH/DLC : basé sur vanilla 1.21.1. À chaque mise à jour, relister les entrées
 # « special = ruler_child » de common/flavorization/*.txt et répercuter ajouts/changements
 # (gouvernements, héritages, name_lists, only_independent/only_vassals, top_liege).
 parent_gives_ruler_child_flavor = {

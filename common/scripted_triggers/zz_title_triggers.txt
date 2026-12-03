@@ -216,7 +216,7 @@ title_is_khagan = {
 }
 
 # "Empereur" par défaut, sans falvor (Basileus, Kaiser, etc)
-# MAJ PATCH/DLC : basé sur vanilla 1.20.1.2. À chaque mise à jour, relister les entrées
+# MAJ PATCH/DLC : basé sur vanilla 1.21.1. À chaque mise à jour, relister les entrées
 # « emperor_* » (special = holder, tier = empire) de common/flavorization/*.txt et exclure ici
 # celles dont la loc FR ne commence pas par une voyelle (attention à la règle top_liege par défaut).
 title_is_emperor_default = {
@@ -298,6 +298,26 @@ title_is_emperor_default = {
                 AND = { # emperor_republic_life_*_roman (prio 111)
                     culture = { has_name_list = name_list_roman }
                     has_realm_law = republic_assembly_term_length_indefinite
+                    # 1.21.1 : entrées plus prioritaires dont le titre ne commence pas par une voyelle
+                    NOR = {
+                        AND = { # emperor_republic_*_venice (prio 113) : Grand doge / Grand gonfaloniere
+                            has_realm_law = republican_elective_succession_law
+                            culture = { has_cultural_pillar = heritage_latin }
+                            has_title = title:c_venezia
+                        }
+                        AND = { # emperor_republic_*_commune_roma (prio 112) : Tribun auguste / Premier du Sénat passent avant Autocrate
+                            has_realm_law = republican_elective_succession_law
+                            OR = {
+                                culture = { has_cultural_pillar = heritage_latin }
+                                culture = { has_cultural_pillar = heritage_byzantine }
+                            }
+                            has_title = title:c_roma_urbs
+                            OR = {
+                                commune_roma_tribune_trigger = yes
+                                commune_roma_keeps_senate_trigger = yes
+                            }
+                        }
+                    }
                 }
                 AND = { # emperor_republic_hereditary_* (prio 107), hors variante latine (Prince Sérénissime, prio 110)
                     has_realm_law = republican_despot_succession_law
