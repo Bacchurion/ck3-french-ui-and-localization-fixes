@@ -37,8 +37,6 @@
 
  ################### Collège des cardinaux
 
- # Uppercase du second principe
- CARDINALS_VIEW_WILL_CHANGE_TENET: "Si [Character.Custom('FR_le_Char_U_Pi')][Character.GetShortUINameNoTooltip] [Select_CString(Character.IsLocalPlayer,'êtes','est')] élu[Character.Custom('FR_E')] à la [Character.GetFaith.GetCollegeElectionTitle.GetNameNoTooltip], [Select_CString(Character.IsLocalPlayer,'vous',Character.Custom('FR_IlElle'))] [Select_CString(Character.IsLocalPlayer,'remplacerez','remplacera')] [CardinalCandidateItem.GetSwappedOutTenet.GetName( Character.GetRite )] avec [Select_CString(Character.IsLocalPlayer,'votre','son')] [core_tenet|El] préféré : [CardinalCandidateItem.GetPreferredTenet.GetName( Character.GetRite )|U]"
  # Affichage du rite du perso et non pas du rite principal
  CARDINALS_VIEW_YOU_WILL_CHANGE_RITE: "Si élu à la [Character.GetFaith.GetCollegeElectionTitle.GetNameNoTooltip], vous pourrez modifier le [Character.GetRite.GetName|l] et changer ses [core_tenets|El] et [doctrines|El]"
 
@@ -69,8 +67,8 @@
  ################### Effets
 
  # Uppercase
- change_appointment_investment_global_investor: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer,'soutenez','soutient')] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'votre','la')] [Concept('candidate_score','candidature')|E][TARGET_CHARACTER.LocalPlayerString('', 'Loc_FR_du_GetShortUIName')] pour [TITLE.GetName] avec $EFFECTIVE_CHANGE|P0$$INVESTMENT_CAP_WARNING$"
- change_appointment_investment_third_investor: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer,'soutenez','soutient')] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'votre','la')] [Concept('candidate_score','candidature')|E][TARGET_CHARACTER.LocalPlayerString('', 'Loc_FR_du_GetShortUIName')] pour [TITLE.GetName] avec $EFFECTIVE_CHANGE|P0$$INVESTMENT_CAP_WARNING$"
+ change_appointment_investment_global_investor: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer,'augmentez','augmente')] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'votre','le')] [candidate_score|El][candidate_score_i][TARGET_CHARACTER.LocalPlayerString('', 'Loc_FR_du_GetShortUIName')] pour [TITLE.GetName] de $EFFECTIVE_CHANGE|P0$$INVESTMENT_CAP_WARNING$"
+ change_appointment_investment_third_investor: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] [Select_CString(CHARACTER.IsLocalPlayer,'augmentez','augmente')] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'votre','le')] [candidate_score|El][candidate_score_i][TARGET_CHARACTER.LocalPlayerString('', 'Loc_FR_du_GetShortUIName')] pour [TITLE.GetName] de $EFFECTIVE_CHANGE|P0$$INVESTMENT_CAP_WARNING$"
 
  ################### Grands projets
 
@@ -92,9 +90,6 @@
  admin_liege_modify_vassal_contract_interaction_desc: "Changer l’administration [puppet_or_actor.Custom('GetProvinceConceptWithArticleNoTooltip')] [recipient.Custom('FR_du_Char_U_Pi')][recipient.GetShortUINameNoTooltip]"
 
  ################### Intrigue
- 
- # Retrait du ")]" affiché dans le tooltip
- indirect_schemes_boilerplate.tt: "\n$BULLET_WITH_TAB$[GetScheme('claim_throne').GetTypeName]\n$BULLET_WITH_TAB$[GetScheme('fabricate_hook').GetTypeName][AddLocalizationIf( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_mandala' ), 'tgp_disbelieve_mandala_boilerplate.tt' )]"
 
  # Fix mot fantoche
  game_concept_clerical_puppet: "Prêtre du pays fantoche"
@@ -121,14 +116,11 @@
  ################### Pays
 
  # Espace manquant
- company_purpose_artisan_effects: "$EFFECT_LIST_BULLET$Les [associates|El] peuvent avoir de l’[inspiration|El][inspiration_i|E]\n$EFFECT_LIST_BULLET$Débloque la [decision|El] [GetDecisionWithKey('craft_artifact_decision').GetName]\n$EFFECT_LIST_BULLET$Débloque l’[travel_option|El] [GetTravelOption('adventurers_gather_inspiration_option').GetName]\n$EFFECT_LIST_BULLET$Débloque l’[character_interaction|El] #V #EMP $fund_inspiration_interaction$#!#!\n$EFFECT_LIST_BULLET$Débloque l’[character_interaction|El]#V #EMP  $merchant_sponsor_construction_interaction$#!#!\n$EFFECT_LIST_BULLET$Débloque les [trade_opportunities|El] #V #EMP $support_guilds_contract$#!#!\n$EFFECT_LIST_BULLET$Peut accéder à des [deputies|El] spéciaux :\n$BULLET_WITH_TAB$#TOOLTIP:COURT_POSITION_TYPE,antiquarian_court_position #L $antiquarian_merchant$#!#!\n\n#F La richesse se mesure à l’aune de ses moyens.#!"
+ company_purpose_artisan_effects: "$EFFECT_LIST_BULLET$Les [associates|El] peuvent avoir de l’[inspiration|El][inspiration_i|E]\n$EFFECT_LIST_BULLET$Débloque la [decision|El] [GetDecisionWithKey('craft_artifact_decision').GetName]\n$EFFECT_LIST_BULLET$Débloque l’[travel_option|El] [GetTravelOption('adventurers_gather_inspiration_option').GetName]\n$EFFECT_LIST_BULLET$Débloque l’[character_interaction|El] #V #EMP $fund_inspiration_interaction$#!#!\n$EFFECT_LIST_BULLET$Débloque l’[character_interaction|El] #V #EMP $merchant_sponsor_construction_interaction$#!#! hors du [realm|El] de votre [merchant_patron|El]\n$EFFECT_LIST_BULLET$Débloque les [trade_opportunities|El] #V #EMP $support_guilds_contract$#!#!\n$EFFECT_LIST_BULLET$Peut accéder à des [deputies|El] spéciaux :\n$BULLET_WITH_TAB$#TOOLTIP:COURT_POSITION_TYPE,antiquarian_court_position #L $antiquarian_merchant$#!#!\n\n#F La richesse se mesure à l’aune de ses moyens.#!"
  company_purpose_creditor_effects: "$EFFECT_LIST_BULLET$Débloque le [casus_belli|El] [seize_realm_cb|E]\n$EFFECT_LIST_BULLET$Débloque l’[character_interaction|El] #V #EMP  $sponsor_war_interaction$#!#! \n$EFFECT_LIST_BULLET$Lorsque ciblé par l’[character_interaction|El] #V #EMP $merchant_patron_request_interaction$#!#!, les récompenses peuvent inclure des [strong_hooks|El] @unspent_strong_hook_icon! #F ($strong_indebted_hook|l$)#!\n$EFFECT_LIST_BULLET$Utiliser des [hooks|El][hook_i|E] sur des personnages [Concept('landed', 'terriens')|E] procure de la [dynasty_prestige|El][dynasty_prestige_i|E] selon leur [title_tier|El]\n$EFFECT_LIST_BULLET$Débloque les [trade_opportunities|El] [SelectLocalization( HasDlcFeature( 'by_god_alone' ), 'company_purpose_creditor_pam_effects', '' )]#V #EMP  $seek_debtors_contract$#!#!\n$EFFECT_LIST_BULLET$Peut accéder à un [deputy|El] spécial :\n$BULLET_WITH_TAB$[GetCourtPositionType('bailiff_court_position').GetName()]\n\n#F C’est dans l’adversité que réside l’opportunité.#!"
  LAW_COST_NO_TOOLTIP: "Coût :#high  [GuiLaw.GetShortCostString]#!"
 
  ################### Personnage
-
- # Upppercase du nom du rite
- RITE_CHARACTER_WINDOW: "[Rite.GetAdjectiveNoTooltip|U]"
 
  ################### Relations de maison
 
@@ -137,7 +129,7 @@
  ################### Religion
 
  # Texte plus court + fix mise en forme
- RITE_VIEW_OUR_VIEW: "Nous les considérons comme #medium [GetPlayer.GetRite.GetRelationNameTo( Rite.Self )|l]#L #V #medium s#!#!#!#!"
+ RITE_VIEW_OUR_VIEW: "Nous considérons ce [rite|El] comme #medium [GetPlayer.GetRite.GetRelationNameTo( Rite.Self )|l]#L #V #medium #!#!#!#!"
  # Fix mise en forme
  RITE_VIEW_THEIR_VIEW: "Ils nous considèrent comme #medium [Rite.GetRelationNameTo( GetPlayer.GetRite )|l]#L #V #medium s#!#!#!#!"
 

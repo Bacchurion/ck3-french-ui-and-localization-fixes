@@ -8,7 +8,7 @@ Ce mod s'adresse avant tout aux joueurs utilisant la version française de Crusa
 
 Lorsque c'est possible, les corrections sont appliquées aux textes plutôt qu'aux éléments d'interface, afin de conserver une compatibilité maximale avec les autres mods. En cas de doute, mettez ce mod tout en haut dans l'ordre de chargement
 
-Le mod peut être ajouté ou retiré en cours de partie sans problème
+Le mod peut être ajouté ou retiré en cours de partie sans problème. Fonctionne en multijoueur.
 
 Les bugs sont remontés en parallèle à Paradox, à chaque mise à jour les corrections éventuelles faites en vanilla sont retirées du mod
 
@@ -23,7 +23,6 @@ Les bugs sont remontés en parallèle à Paradox, à chaque mise à jour les cor
 [*] Paramètre des messages : l'interface ne dépasse plus de la fenêtre
 [*] Personnage : les emblèmes de la diplomatie ne sortent plus de leur cadre si les personnages ont plus de 7 revendications
 [*] Positions de cour : les traits et aptitudes des candidats ne débordent plus de leur cadre
-[*] Religions : Le texte d'attitude envers les rites est affiché en entier
 [/list]
 
 [h2]Articles des titres[/h2]
@@ -71,7 +70,6 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [list]
 [*] Artéfacts : retrait des termes "Pin" / "Badge" résiduels de la localisation anglaise en fin de nom pour les insignes de pèlerin
 [*] Chasse : correction de la résolution d'une variable en erreur dans la description de l'activité
-[*] Collège des cardinaux : les noms des principes ont bien tous une majuscule
 [*] Collège des cardinaux : fix du nom du rite dominant affiché à la place du rite du personnage
 [*] Commerce : correction du nom des routes commerciales (ex: "La route Vin Compagnie XXX" => "La route du vin de Compagnie XXX")
 [*] Complots : le nom des complots ne s'affichent plus avec le mauvais déterminant (ex: "échec du assassinat")
@@ -79,10 +77,8 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] Contrats commerciaux : reformulation des gain/perte des droits de marché dans les effets
 [*] Correction de "au Papauté" => "au Pape" ou "à la Papauté" selon les cas (interface, décisions)
 [*] Interaction "Modification de l’administration" : déterminant dynamique ("la province", "le circuit")
-[*] Intrigue : fix du tooltip du Retrait de la vie publique qui affichait un "')]"
 [*] Intrigue : fix du nom du complot de parrainage des guildes
 [*] Inventaire : Le nombre de revendications n'empiète plus sur le libellé du bouton
-[*] Personnage : Le nom du rite a bien une majuscule
 [*] Principes : Reformulation d'un effet du principe Adaptabilité pour plus de clarté
 [*] Religions : Le texte d'attitude envers les rites est correctement mis en forme et n'est plus tronqué
 [/list]
@@ -93,8 +89,6 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] [b]bp2_yearly_8040_confess_crush[/b] : fix du scope pour l'affichage correct des amants/amantes
 [*] [b]"Concurrent commun"[/b] : reformulation du texte
 [*] [b]"Derniers sacrements"[/b] : reformulation d'une phrase maladroite pour la confession d'une liaison
-[*] [b]"Jugement prophétique"[/b] : fix affichage de l'option 1, tout le texte est désormais affiché
-[*] [b]"Marché saturé"[/b] : fix de l'affichage du nom de la famille possédant la compagnie
 [*] [b]"Mon amant.e immonde"[/b] : fix du scope dans la première option
 [*] [b]"Notre position sur XXX"[/b] : fix de la clé de relation manquante ("m <nom>" => "mon vassal <nom>" / "ma vassale <nom>")
 [*] [b]pam_the_christian_church.*[/b] : fix de toutes les occurences de "l'Chrétienté" en "la Chrétienté"

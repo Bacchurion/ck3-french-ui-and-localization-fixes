@@ -3,7 +3,6 @@
  pam_interactions_events.0070.a: "« [ROOT.Char.GetFaith.WarGodName|U] est à nos côtés ! #EMP Aux armes !#! »"
 
  # L'Chrétienté => la Chrétienté
- pam_the_christian_church.0052.desc.intro: "Un chœur de voix s’élève dans l’obscurité qui enveloppe la [GetSituation('the_christian_church').GetTopSubRegion.GetName].\n\n« #EMP Rome se présente comme une Sodome moderne !#! »\n\n« #EMP Le pape se fait à la fois proxénète et prostituée !#! »\n\nMême ceux qui ont un point de vue plutôt modéré doivent admettre que l’Église est en crise et que des réformes sont nécessaires."
  pam_the_christian_church.0053.desc.intro: "Nous devons nous réjouir des progrès remarquables de notre mission ! Les frontières de la [GetSituation('the_christian_church').GetTopSubRegion.GetName] s’étendent, car les sauvages païens apprennent à suivre la voie du Christ.\n\nMalheureusement, tous n’accueillent pas favorablement les enseignements de l’Église. Il n’y a rien à craindre, car s’ils rejettent nos missionnaires, ils découvriront nos prières par la pointe de l’épée !\n\n"
  pam_the_christian_church.0053.desc.eastern: "Même si Rome prétend ne vouloir que la conversion de ceux qui vivent en dehors de la [GetSituation('the_christian_church').GetTopSubRegion.GetName], nous devons rester vigilants au cas où elle nous priverait de notre rite [ROOT.Char.GetRite.GetAdherentName] – ou pire encore : brandirait ses épées encore maculées de sang païen contre ses frères chrétiens."
  pam_the_christian_church.0057.desc.intro.common: "Les conflits au sein de l’Église prennent fin. La [GetSituation('the_christian_church').GetTopSubRegion.GetName] entre dans une ère de paix et de communion"
@@ -25,9 +24,6 @@
  ecumenical_council_events.0010.desc.intro_core_demote_good: "\n\n« Cette pratique perd en popularité. C’est le bon moment pour arrêter de la soutenir », me conseille m[ROOT.Char.Custom2( 'FR_RelationToMeShort_OnA', SCOPE.sC('court_chaplain'))] [court_chaplain.GetFirstName]."
  ecumenical_council_events.0010.desc.intro_prohibited_promote_good: "\n\n« Cette pratique gagne en popularité. Il serait peut-être judicieux d’envisager de la soutenir », suggère m[ROOT.Char.Custom2( 'FR_RelationToMeShort_OnA', SCOPE.sC('court_chaplain'))] [court_chaplain.GetFirstName]."
  ecumenical_council_events.0010.desc.intro_prohibited_promote_bad: "\n\n« Cette pratique est obscure. La soutenir pourrait être dangereux », m’avertit m[ROOT.Char.Custom2( 'FR_RelationToMeShort_OnA', SCOPE.sC('court_chaplain'))] [court_chaplain.GetFirstName]."
-  
- # Fix occurences de friend -> prophet
- pam_secular_faith_events.0014.a: "[prophet.GetSheHe|U] est un[prophet.Custom('FR_E')] véritable [Select_CString(prophet.IsFemale,'prophétesse','prophète')]."
 
  # Uppercase WarGod
  great_holy_war.0053.a: "[the_faith.WarGodName|U] nous a abandonné !"
@@ -47,9 +43,6 @@
 
  # Fix double "la" (le nom de la route commerciale le contient déjà)
  gdp_merchant_trade_opportunity.9050.reason_trader_changed: "[trade_opportunity_route.GetName] n’a plus le négociant dont dépendait l'opportunité."
-
- # "de la famille de la XXX" => "de la famille XXX"
- gdp_trade_good_flavor.1047.desc: "[tgf_trader.GetFirstName], m[tgf_trader.Custom('FR_OnA')] négociant[tgf_trader.Custom('FR_E')], est hors de ses gonds : [tgf_rival.GetFirstName], de la [tgf_rival.Custom('GetTgfCompanyWord')|l] [tgf_rival.GetHouse.GetBaseNameNoTooltip] vend [tgf_good.Custom('GetTradeGood')] au marché de [tgf_source_county.GetNameNoTier] pour un prix si dérisoire que même le transport doit coûter plus cher.\n\nCette histoire éveille ma curiosité. À ce prix là, difficile de passer à côté... Je devrais peut-être acheter le tout."
 
  # Reformulation de la demande
  gdp_merchant.0060.desc: "C’est difficile à écrire et à admettre, mais je dois bien avouer que j’ai de plus en plus de mal à supporter les désagréments de la route et les disputes incessantes sur les marchés.\n\nPourriez-vous demander mon retour au siège de la compagnie, au moins pour un certain temps ?"
