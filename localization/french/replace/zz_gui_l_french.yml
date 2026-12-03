@@ -46,7 +46,7 @@
  COMMISSION_TRADE_ROUTE_NAME: "La [AddLocalizationIf( GreaterThan_int32( TradeRoute.GetNameNumber, '(int32)1' ), 'TRADE_ROUTE_NAME_ORDINAL' )]route [TradeGoodType.Custom('FR_Du_GetTradeGood')] [TradeRoute.GetCommissioner.GetPrimaryTitle.GetAdjectiveNoTooltip]"
 
  # de épices => des épices
- trade_good_spices_name_FR_De: "des épices"  # spices
+ trade_good_spices_name_FR_De: "d’épices"  # spices
  ################### Contrats
 
  # Double "la" (contenu dans le nom de la route)
@@ -128,8 +128,6 @@
 
  ################### Religion
 
- # Texte plus court + fix mise en forme
- RITE_VIEW_OUR_VIEW: "Nous considérons ce [rite|El] comme #medium [GetPlayer.GetRite.GetRelationNameTo( Rite.Self )|l]#L #V #medium #!#!#!#!"
  # Fix mise en forme
  RITE_VIEW_THEIR_VIEW: "Ils nous considèrent comme #medium [Rite.GetRelationNameTo( GetPlayer.GetRite )|l]#L #V #medium s#!#!#!#!"
 
