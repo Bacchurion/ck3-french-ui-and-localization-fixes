@@ -84,6 +84,12 @@
  # Ajout espace pour le coût de la redirection d'une guerre sainte
  CHANGE_GHW_TARGET_COST: "Coût : [ChangeGHWTargetWindow.GetCost]"
 
+ # Interface de l'armée : inversion nom et adjectif. Un peu de bricolage pour que IDENTIFIER fonctionne + espace rajoutée
+ UNIT_TOOLTIP_HEADER: "[SelectLocalization(ARMY.GetOwner.IsPlayer, 'OWN_ARMY', 'OTHER_ARMY')]$IDENTIFIER|l$"
+ OWN_ARMY: "Votre [Army.GetTypeName|l]"
+ OTHER_ARMY: "[Army.GetTypeName] "
+ UNIT_TYPE_MY: ""
+
  ################### Interactions
 
  admin_liege_modify_vassal_contract_interaction: "Modifier l’administration [GetPlayer.Custom('GetProvinceConceptWithArticleNoTooltip')]"

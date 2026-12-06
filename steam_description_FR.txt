@@ -14,6 +14,7 @@ Les bugs sont remontés en parallèle à Paradox, à chaque mise à jour les cor
 
 [h2]Interface[/h2]
 [list]
+[*] Armée : inversion du nom et de l'adjectif pour l'affichage des unités dans l'interface, avec correction de l'espacement
 [*] Contrats vassaliques : ajustement de la taille du texte des obligations pour qu'il ne dépasse plus du cadre
 [*] Commerce : les éventuelles relations de maison avec les concurrents ne dépassent plus du cadre
 [*] Couronnements : le texte d'intention "Impressionner les personnes présentes" ne dépasse plus du bouton
