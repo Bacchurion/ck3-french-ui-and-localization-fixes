@@ -95,6 +95,9 @@
  admin_liege_modify_vassal_contract_interaction: "Modifier l’administration [GetPlayer.Custom('GetProvinceConceptWithArticleNoTooltip')]"
  admin_liege_modify_vassal_contract_interaction_desc: "Changer l’administration [puppet_or_actor.Custom('GetProvinceConceptWithArticleNoTooltip')] [recipient.Custom('FR_du_Char_U_Pi')][recipient.GetShortUINameNoTooltip]"
 
+ # Création de ligue : prise en compte du cas où ce n'est pas *notre* ligue
+ invite_to_trade_league_interaction_join_tooltip: "[recipient.GetPrimaryTitle.GetName|U] rejoindra la [trade_league|El] en tant que membre"
+
  ################### Intrigue
 
  # Fix mot fantoche
