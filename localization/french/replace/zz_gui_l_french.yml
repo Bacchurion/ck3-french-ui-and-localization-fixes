@@ -192,3 +192,7 @@
  activity_hunt_host_desc_prestige_fame: "de la [prestige_experience|Eql][prestige_experience_i|E]"
  activity_hunt_host_desc_prestige: "$BULLET_WITH_TAB$Les participants peuvent gagner [SelectLocalization( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_merchant' ), 'activity_hunt_host_desc_prestige_fame', 'activity_hunt_host_desc_prestige_prestige' )]\n$BULLET_WITH_TAB$Les participants peuvent gagner de la [legitimacy|El] [legitimacy_i]\n$BULLET_WITH_TAB$Les participants peuvent perdre du [stress|El][stress_loss_i]\n"
 
+ # Retrait double "la"
+ ASSIGN_TRADER_EFFECT: "Désigne [TARGET_CHARACTER.Custom('FR_le_Char_U_P')][TARGET_CHARACTER.GetUIName] comme [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
+ ASSIGN_TRADER_EFFECT_FIRST: "Vous devenez le [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
+ ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName] devient le [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
