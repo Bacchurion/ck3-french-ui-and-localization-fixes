@@ -487,3 +487,8 @@ title_is_episcopus = {
     has_council_position = councillor_court_chaplain
     liege ?= { highest_held_title_tier >= tier_duchy }
 }
+
+title_is_chanoinesse = {
+    is_female = yes
+    primary_title ?= title:d_imperial_canonesses
+}
