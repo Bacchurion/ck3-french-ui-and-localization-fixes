@@ -55,3 +55,6 @@
 
  # Retrait déterminant
  court_chaplain_task.0311.opening: "En quelques mois, [councillor.Custom('FR_le_Char_Pi')][councillor.GetTitledFirstName], [councillor.GetCouncilTitle|l] [councillor_liege.Custom('FR_du_Char_Pi')][councillor_liege.GetTitledFirstName], a réuni de faux contrats et des histoires inventées de toutes pièces."
+
+ # Retrait déterminant de la localité (que l'on ne peut déterminer à ce stade)
+ stewardship_domain.5031.desc: "[county.GetName] traverse une période difficile. Les rapports qui arrivent les uns après les autres détaillent l’état désastreux des affaires dans la région, et les paysans ont commencé à parler de solutions #EMP de remplacement#!..."

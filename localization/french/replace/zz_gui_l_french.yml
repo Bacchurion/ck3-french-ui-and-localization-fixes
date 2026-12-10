@@ -196,3 +196,7 @@
  ASSIGN_TRADER_EFFECT: "Désigne [TARGET_CHARACTER.Custom('FR_le_Char_U_P')][TARGET_CHARACTER.GetUIName] comme [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
  ASSIGN_TRADER_EFFECT_FIRST: "Vous devenez le [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
  ASSIGN_TRADER_EFFECT_THIRD: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName] devient le [trader|El] de [TRADE_ROUTE.GetName] via $TASK$"
+
+################### Vote de loi
+
+LAW_CHANGE_WINDOW_SUBSTITUTED_LAW: "Si la loi passe, elle remplacera [LawChangeWindow.GetCurrentLaw.GetLaw.GetName]"
