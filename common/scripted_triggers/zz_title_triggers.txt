@@ -8,7 +8,7 @@ title_is_cardinal = {
     has_character_flag = cardinal_flag
     exists = clerical_elector_title
     primary_title ?= clerical_elector_title
-    pam_is_antipope_trigger = no
+    fr_is_antipope_trigger = no
     NOT = { religious_head_or_challenger ?= this }
     NOT = { has_trait = saint }
 }
@@ -28,14 +28,14 @@ title_is_archbishop = {
 
     OR = {
         faith = faith:catholic
-        rite = {
+        rite ?= {
             rite_has_doctrine = special_doctrine_is_western_christian_faith
         }
     }
 
     title_is_cardinal = no
 
-    pam_is_antipope_trigger = no
+    fr_is_antipope_trigger = no
     NOT = { religious_head_or_challenger ?= this }
     NOT = { has_trait = saint }
 
@@ -75,12 +75,12 @@ title_is_bishop = {
 
     OR = {
         faith = faith:catholic
-        rite = {
+        rite ?= {
             rite_has_doctrine = special_doctrine_is_western_christian_faith
         }
     }
 
-    pam_is_antipope_trigger = no
+    fr_is_antipope_trigger = no
     NOT = { religious_head_or_challenger ?= this }
     NOT = { exists = clerical_elector_title }
     NOT = { has_trait = saint }
@@ -105,7 +105,7 @@ title_is_prince_or_duke_archbishop = {
 
     OR = {
         faith = faith:catholic
-        rite = {
+        rite ?= {
             rite_has_doctrine = special_doctrine_is_western_christian_faith
         }
     }
@@ -114,7 +114,7 @@ title_is_prince_or_duke_archbishop = {
     # (le trigger du cardinal vérifie le titre principal)
     title_is_cardinal = no
 
-    pam_is_antipope_trigger = no
+    fr_is_antipope_trigger = no
     NOT = { religious_head_or_challenger ?= this }
     NOT = { has_trait = saint }
 
@@ -177,7 +177,7 @@ title_is_shogun = {
 # Dirigeant coréen
 title_is_gugwang = {
     has_title = title:e_goryeo
-    culture = {
+    culture ?= {
         has_cultural_pillar = heritage_korean
     }
 }
@@ -186,7 +186,7 @@ title_is_gugwang = {
 title_is_hwangje = {
     is_independent_ruler = yes
     highest_held_title_tier >= tier_kingdom
-    culture = { has_cultural_pillar = heritage_korean }
+    culture ?= { has_cultural_pillar = heritage_korean }
 }
 
 # Intendant chinois, titre pour un vassal de niveau royaume
@@ -229,15 +229,15 @@ title_is_emperor_default = {
         tgp_is_any_minister = yes
         has_character_flag = devaraja_flag
         has_title = title:k_chrysanthemum_throne
-        top_liege = { # emperor_feudal_male_german (Kaiser) : règle top_liege par défaut => culture ET gouvernement du suzerain suprême
-            culture = { has_cultural_pillar = heritage_central_germanic }
+        top_liege ?= { # emperor_feudal_male_german (Kaiser) : règle top_liege par défaut => culture ET gouvernement du suzerain suprême
+            culture ?= { has_cultural_pillar = heritage_central_germanic }
             OR = {
                 has_government = feudal_government
                 has_government = tribal_government
                 has_government = administrative_government
             }
         }
-        top_liege = { # Flavors top_liege par défaut, gouvernements feudal/clan/tribal/admin/republic (Sultan, Akanhene, Alafin, Boqor, Kaya Magha, Soma…)
+        top_liege ?= { # Flavors top_liege par défaut, gouvernements feudal/clan/tribal/admin/republic (Sultan, Akanhene, Alafin, Boqor, Kaya Magha, Soma…)
             OR = {
                 has_government = feudal_government
                 has_government = clan_government
@@ -246,29 +246,29 @@ title_is_emperor_default = {
                 has_government = republic_government
             }
             OR = {
-                culture = { has_name_list = name_list_beja }              # Sultan
-                culture = { has_cultural_pillar = heritage_central_african } # Sultan
-                culture = { has_cultural_pillar = heritage_sahelian }
-                culture = { has_cultural_pillar = heritage_senegambian }
-                culture = { has_cultural_pillar = heritage_akan }
-                culture = { has_cultural_pillar = heritage_yoruba }
-                culture = { has_name_list = name_list_somali }
-                culture = { has_name_list = name_list_afar }
+                culture ?= { has_name_list = name_list_beja }              # Sultan
+                culture ?= { has_cultural_pillar = heritage_central_african } # Sultan
+                culture ?= { has_cultural_pillar = heritage_sahelian }
+                culture ?= { has_cultural_pillar = heritage_senegambian }
+                culture ?= { has_cultural_pillar = heritage_akan }
+                culture ?= { has_cultural_pillar = heritage_yoruba }
+                culture ?= { has_name_list = name_list_somali }
+                culture ?= { has_name_list = name_list_afar }
             }
         }
-        top_liege = { # Flavors top_liege par défaut, sans republic
+        top_liege ?= { # Flavors top_liege par défaut, sans republic
             OR = {
                 AND = {
                     OR = { has_government = feudal_government has_government = clan_government has_government = tribal_government has_government = administrative_government }
-                    OR = { culture = { has_name_list = name_list_hausa } culture = { has_cultural_pillar = heritage_berber } }
+                    OR = { culture ?= { has_name_list = name_list_hausa } culture ?= { has_cultural_pillar = heritage_berber } }
                 }
                 AND = {
                     OR = { has_government = feudal_government has_government = clan_government has_government = administrative_government has_government = republic_government }
-                    culture = { has_name_list = name_list_ethiopian }
+                    culture ?= { has_name_list = name_list_ethiopian }
                 }
                 AND = {
                     OR = { has_government = feudal_government has_government = clan_government has_government = administrative_government }
-                    OR = { culture = { has_name_list = name_list_turkish } culture = { has_cultural_pillar = heritage_iranian } }
+                    OR = { culture ?= { has_name_list = name_list_turkish } culture ?= { has_cultural_pillar = heritage_iranian } }
                 }
             }
         }
@@ -278,7 +278,7 @@ title_is_emperor_default = {
                 has_government = feudal_government
                 has_government = administrative_government
             }
-            culture = { has_name_list = name_list_greek }
+            culture ?= { has_name_list = name_list_greek }
         }
         AND = { # emperor_feudal_male_altaic_group (Khagan)
             OR = {
@@ -287,8 +287,8 @@ title_is_emperor_default = {
                 has_government = tribal_government
             }
             OR = {
-                culture = { has_cultural_pillar = heritage_mongolic }
-                culture = { has_cultural_pillar = heritage_turkic }
+                culture ?= { has_cultural_pillar = heritage_mongolic }
+                culture ?= { has_cultural_pillar = heritage_turkic }
             }
         }
         has_government = tribal_government # emperor_tribal_male (Grand roi), emperor_tribal_female (Grande reine)
@@ -296,20 +296,20 @@ title_is_emperor_default = {
             has_government = republic_government
             NOR = {
                 AND = { # emperor_republic_life_*_roman (prio 111)
-                    culture = { has_name_list = name_list_roman }
+                    culture ?= { has_name_list = name_list_roman }
                     has_realm_law = republic_assembly_term_length_indefinite
                     # 1.21.1 : entrées plus prioritaires dont le titre ne commence pas par une voyelle
                     NOR = {
                         AND = { # emperor_republic_*_venice (prio 113) : Grand doge / Grand gonfaloniere
                             has_realm_law = republican_elective_succession_law
-                            culture = { has_cultural_pillar = heritage_latin }
+                            culture ?= { has_cultural_pillar = heritage_latin }
                             has_title = title:c_venezia
                         }
                         AND = { # emperor_republic_*_commune_roma (prio 112) : Tribun auguste / Premier du Sénat passent avant Autocrate
                             has_realm_law = republican_elective_succession_law
                             OR = {
-                                culture = { has_cultural_pillar = heritage_latin }
-                                culture = { has_cultural_pillar = heritage_byzantine }
+                                culture ?= { has_cultural_pillar = heritage_latin }
+                                culture ?= { has_cultural_pillar = heritage_byzantine }
                             }
                             has_title = title:c_roma_urbs
                             OR = {
@@ -321,7 +321,7 @@ title_is_emperor_default = {
                 }
                 AND = { # emperor_republic_hereditary_* (prio 107), hors variante latine (Prince Sérénissime, prio 110)
                     has_realm_law = republican_despot_succession_law
-                    NOT = { culture = { has_cultural_pillar = heritage_latin } }
+                    NOT = { culture ?= { has_cultural_pillar = heritage_latin } }
                 }
             }
         }
@@ -369,7 +369,7 @@ title_is_emir = {
 
         # Exceptions culturelles.
         AND = {
-            culture = { has_cultural_pillar = heritage_arabic }
+            culture ?= { has_cultural_pillar = heritage_arabic }
             OR = {
                 has_government = feudal_government
                 has_government = clan_government
@@ -377,7 +377,7 @@ title_is_emir = {
             }
         }
         AND = {
-            culture = { has_cultural_pillar = heritage_berber }
+            culture ?= { has_cultural_pillar = heritage_berber }
             OR = {
                 has_government = feudal_government
                 has_government = clan_government
@@ -386,7 +386,7 @@ title_is_emir = {
             }
         }
         AND = {
-            culture = { has_name_list = name_list_beja }
+            culture ?= { has_name_list = name_list_beja }
             OR = {
                 has_government = feudal_government
                 has_government = clan_government
@@ -396,7 +396,7 @@ title_is_emir = {
             }
         }
         AND = {
-            culture = { has_cultural_pillar = heritage_iberian }
+            culture ?= { has_cultural_pillar = heritage_iberian }
             has_government = clan_government
         }
     }
@@ -413,7 +413,7 @@ title_has_special_prince_flavor = {
 
 title_has_khorezmshah_flavor = {
     has_title = title:d_khorezm
-    culture = { has_cultural_pillar = heritage_iranian }
+    culture ?= { has_cultural_pillar = heritage_iranian }
     OR = {
         has_government = feudal_government
         has_government = clan_government
@@ -423,7 +423,7 @@ title_has_khorezmshah_flavor = {
 
 title_has_independent_iranian_duke_flavor = {
     highest_held_title_tier = tier_duchy
-    culture = { has_cultural_pillar = heritage_iranian }
+    culture ?= { has_cultural_pillar = heritage_iranian }
     OR = {
         has_government = feudal_government
         has_government = clan_government
@@ -441,7 +441,7 @@ title_is_amir_al_umara = {
         has_government = tribal_government
         has_government = feudal_government
     }
-    culture = { has_cultural_pillar = heritage_berber }
+    culture ?= { has_cultural_pillar = heritage_berber }
     is_independent_ruler = yes
 }
 
@@ -453,7 +453,7 @@ title_is_amir_e_amiran = {
         has_government = administrative_government
         has_government = feudal_government
     }
-    culture = { has_cultural_pillar = heritage_iranian }
+    culture ?= { has_cultural_pillar = heritage_iranian }
     title_has_special_prince_flavor = no
 }
 
@@ -464,8 +464,8 @@ title_is_tenno = {
 title_is_samrat = {
     highest_held_title_tier = tier_empire
     OR = {
-        culture = { has_cultural_pillar = heritage_dravidian }
-        culture = { has_cultural_pillar = heritage_indo_aryan }
+        culture ?= { has_cultural_pillar = heritage_dravidian }
+        culture ?= { has_cultural_pillar = heritage_indo_aryan }
     }
 }
 
@@ -476,13 +476,13 @@ title_is_mufti = {
 title_is_gonfaloniere = {
     highest_held_title_tier = tier_empire
     has_government = republic_government
-    culture = { has_cultural_pillar = heritage_latin }
+    culture ?= { has_cultural_pillar = heritage_latin }
 }
 
 title_is_episcopus = {
     OR = {
         faith = faith:orthodox
-        rite = { rite_has_doctrine = special_doctrine_is_eastern_christian_faith }
+        rite ?= { rite_has_doctrine = special_doctrine_is_eastern_christian_faith }
     }
     has_council_position = councillor_court_chaplain
     liege ?= { highest_held_title_tier >= tier_duchy }

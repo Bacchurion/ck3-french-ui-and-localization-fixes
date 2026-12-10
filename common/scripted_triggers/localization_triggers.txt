@@ -56,7 +56,7 @@ use_neutral_loc = {
         any_spouse = { title_is_amir_al_umara = yes }
         title_is_amir_e_amiran = yes
         any_spouse = { title_is_amir_e_amiran = yes }
-        pam_is_antipope_trigger = yes
+        fr_is_antipope_trigger = yes
         is_empress_mother = yes
         title_is_episcopus = yes
     }
@@ -65,4 +65,11 @@ use_neutral_loc = {
 use_prioritary_neutral_loc = {
     OR = {
     }
+}
+
+# Garde autour du trigger vanilla : évite l'erreur « faith trigger [ Failed context switch ] »
+# quand le personnage n'a pas de foi valide (scope invalide, personnage purgé…)
+fr_is_antipope_trigger = {
+    exists = faith
+    pam_is_antipope_trigger = yes
 }

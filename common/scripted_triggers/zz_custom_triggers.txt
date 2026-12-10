@@ -17,14 +17,14 @@ parent_gives_ruler_child_flavor = {
         AND = {
             primary_title.tier >= tier_kingdom
             OR = {
-                culture = { has_cultural_pillar = heritage_iranian }
-                culture = { has_cultural_pillar = heritage_dravidian }
-                culture = { has_cultural_pillar = heritage_indo_aryan }
-                culture = { has_cultural_pillar = heritage_burman }
-                culture = { has_cultural_pillar = heritage_tai }
-                culture = { has_cultural_pillar = heritage_mon_khmer }
+                culture ?= { has_cultural_pillar = heritage_iranian }
+                culture ?= { has_cultural_pillar = heritage_dravidian }
+                culture ?= { has_cultural_pillar = heritage_indo_aryan }
+                culture ?= { has_cultural_pillar = heritage_burman }
+                culture ?= { has_cultural_pillar = heritage_tai }
+                culture ?= { has_cultural_pillar = heritage_mon_khmer }
                 AND = {
-                    culture = { has_cultural_pillar = heritage_austronesian }
+                    culture ?= { has_cultural_pillar = heritage_austronesian }
                     OR = {
                         religion = religion:hinduism_religion
                         religion = religion:buddhism_religion
@@ -33,7 +33,7 @@ parent_gives_ruler_child_flavor = {
                 }
                 AND = {
                     primary_title.tier = tier_kingdom
-                    culture = { has_name_list = name_list_tangut }
+                    culture ?= { has_name_list = name_list_tangut }
                 }
             }
         }
@@ -45,7 +45,7 @@ parent_gives_ruler_child_flavor = {
         # Duché : Gōngzi (culture Han du suzerain suprême)
         AND = {
             primary_title.tier = tier_duchy
-            top_liege = { culture = { has_name_list = name_list_han } }
+            top_liege ?= { culture ?= { has_name_list = name_list_han } }
             OR = {
                 has_government = feudal_government
                 has_government = clan_government
@@ -70,7 +70,7 @@ parent_gives_ruler_child_flavor = {
                     }
                 }
                 AND = {
-                    culture = { has_name_list = name_list_han }
+                    culture ?= { has_name_list = name_list_han }
                     OR = {
                         has_government = celestial_government
                         has_government = meritocratic_government
@@ -98,7 +98,7 @@ parent_gives_ruler_child_flavor = {
                     }
                 }
                 AND = {
-                    culture = { has_name_list = name_list_han }
+                    culture ?= { has_name_list = name_list_han }
                     OR = {
                         has_government = celestial_government
                         has_government = steppe_admin_government
@@ -119,7 +119,7 @@ parent_gives_ruler_child_flavor = {
                 has_government = steppe_admin_government
                 has_government = celestial_government
                 AND = {
-                    culture = { has_name_list = name_list_han }
+                    culture ?= { has_name_list = name_list_han }
                     OR = {
                         has_government = feudal_government
                         has_government = clan_government

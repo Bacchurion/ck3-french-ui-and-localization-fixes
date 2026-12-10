@@ -59,8 +59,8 @@ FR_le_Char = {
 				AND = { # emperor (Empereur), emperor_female (Impératrice)
 					highest_held_title_tier = tier_empire
 					NOR = {
-						culture = { has_cultural_pillar = heritage_central_germanic } # Kaiser
-						culture = { has_name_list = name_list_greek } # Basileus
+						culture ?= { has_cultural_pillar = heritage_central_germanic } # Kaiser
+						culture ?= { has_name_list = name_list_greek } # Basileus
 						AND = { # emperor_feudal_male_altaic_group (Khagan)
 							OR = {
 								has_government = feudal_government
@@ -68,8 +68,8 @@ FR_le_Char = {
 								has_government = tribal_government
 							}
 							OR = {
-								culture = { has_cultural_pillar = heritage_mongolic }
-								culture = { has_cultural_pillar = heritage_turkic }
+								culture ?= { has_cultural_pillar = heritage_mongolic }
+								culture ?= { has_cultural_pillar = heritage_turkic }
 							}
 						}
 						has_government = tribal_government # emperor_tribal_male (Grand roi), emperor_tribal_female (Grande reine)
@@ -92,7 +92,7 @@ FR_le_Char = {
 				}
 				AND = { # king_feudal_male_uyghur (Idiqut), king_feudal_female_uyghur (Idiqut)
 					highest_held_title_tier = tier_kingdom
-					culture = { has_name_list = name_list_uyghur }
+					culture ?= { has_name_list = name_list_uyghur }
 					OR = {
 						has_government = feudal_government
 						has_government = clan_government
@@ -108,7 +108,7 @@ FR_le_Char = {
 									has_government = feudal_government
 									has_government = clan_government
 								}
-								culture = { has_name_list = name_list_turkish }
+								culture ?= { has_name_list = name_list_turkish }
 							}
 						}
 						AND = {
@@ -117,13 +117,13 @@ FR_le_Char = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
-							culture = { has_name_list = name_list_turkish }
+							culture ?= { has_name_list = name_list_turkish }
 						}
 					}
 				}
 				AND = { # duke_feudal_male_sogdian (Ikhshide)
 					is_female = no
-					culture = { has_name_list = name_list_sogdian }
+					culture ?= { has_name_list = name_list_sogdian }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -135,10 +135,10 @@ FR_le_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
+						top_liege ?= {
 							OR = {
-								culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-								culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+								culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+								culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 							}
 							OR = {
 								has_government = feudal_government
@@ -148,8 +148,8 @@ FR_le_Char = {
 						}
 					}
 					OR = {
-						culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-						culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+						culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+						culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 					}
 					highest_held_title_tier = tier_duchy
 					OR = {
@@ -163,15 +163,15 @@ FR_le_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_arabic }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_arabic }
 							OR = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
 						}
 					}
-					culture = { has_cultural_pillar = heritage_arabic }
+					culture ?= { has_cultural_pillar = heritage_arabic }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -183,12 +183,12 @@ FR_le_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_iberian }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_iberian }
 							has_government = clan_government
 						}
 					}
-					culture = { has_cultural_pillar = heritage_iberian }
+					culture ?= { has_cultural_pillar = heritage_iberian }
 					highest_held_title_tier = tier_duchy
 					has_government = clan_government
 				}
@@ -208,9 +208,9 @@ FR_le_Char = {
 				# 				has_government = feudal_government
 				# 				has_government = tribal_government
 				# 			}
-				# 			culture = { has_name_list = name_list_english }
-				# 			culture = { has_name_list = name_list_anglo_saxon }
-				# 			culture = { has_name_list = name_list_scottish }
+				# 			culture ?= { has_name_list = name_list_english }
+				# 			culture ?= { has_name_list = name_list_anglo_saxon }
+				# 			culture ?= { has_name_list = name_list_scottish }
 				# 		}
 				# 	}
 				# }
@@ -243,7 +243,7 @@ FR_le_Char = {
 						has_government = feudal_government
 						has_government = clan_government
 					}
-					culture = { has_cultural_pillar = heritage_iranian }
+					culture ?= { has_cultural_pillar = heritage_iranian }
 				}
 				primary_title = title:k_austria # archduke (Archiduc), archduchess (Archiduchesse)
 			}
@@ -342,8 +342,8 @@ FR_du_Char = {
 				AND = { # emperor (Empereur), emperor_female (Impératrice)
 					highest_held_title_tier = tier_empire
 					NOR = {
-						culture = { has_cultural_pillar = heritage_central_germanic } # Kaiser
-						culture = { has_name_list = name_list_greek } # Basileus
+						culture ?= { has_cultural_pillar = heritage_central_germanic } # Kaiser
+						culture ?= { has_name_list = name_list_greek } # Basileus
 						AND = { # emperor_feudal_male_altaic_group (Khagan)
 							OR = {
 								has_government = feudal_government
@@ -351,8 +351,8 @@ FR_du_Char = {
 								has_government = tribal_government
 							}
 							OR = {
-								culture = { has_cultural_pillar = heritage_mongolic }
-								culture = { has_cultural_pillar = heritage_turkic }
+								culture ?= { has_cultural_pillar = heritage_mongolic }
+								culture ?= { has_cultural_pillar = heritage_turkic }
 							}
 						}
 						has_government = tribal_government # emperor_tribal_male (Grand roi), emperor_tribal_female (Grande reine)
@@ -375,7 +375,7 @@ FR_du_Char = {
 				}
 				AND = { # king_feudal_male_uyghur (Idiqut), king_feudal_female_uyghur (Idiqut)
 					highest_held_title_tier = tier_kingdom
-					culture = { has_name_list = name_list_uyghur }
+					culture ?= { has_name_list = name_list_uyghur }
 					OR = {
 						has_government = feudal_government
 						has_government = clan_government
@@ -391,7 +391,7 @@ FR_du_Char = {
 									has_government = feudal_government
 									has_government = clan_government
 								}
-								culture = { has_name_list = name_list_turkish }
+								culture ?= { has_name_list = name_list_turkish }
 							}
 						}
 						AND = {
@@ -400,13 +400,13 @@ FR_du_Char = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
-							culture = { has_name_list = name_list_turkish }
+							culture ?= { has_name_list = name_list_turkish }
 						}
 					}
 				}
 				AND = { # duke_feudal_male_sogdian (Ikhshide)
 					is_female = no
-					culture = { has_name_list = name_list_sogdian }
+					culture ?= { has_name_list = name_list_sogdian }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -418,10 +418,10 @@ FR_du_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
+						top_liege ?= {
 							OR = {
-								culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-								culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+								culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+								culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 							}
 							OR = {
 								has_government = feudal_government
@@ -431,8 +431,8 @@ FR_du_Char = {
 						}
 					}
 					OR = {
-						culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-						culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+						culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+						culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 					}
 					highest_held_title_tier = tier_duchy
 					OR = {
@@ -446,15 +446,15 @@ FR_du_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_arabic }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_arabic }
 							OR = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
 						}
 					}
-					culture = { has_cultural_pillar = heritage_arabic }
+					culture ?= { has_cultural_pillar = heritage_arabic }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -466,12 +466,12 @@ FR_du_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_iberian }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_iberian }
 							has_government = clan_government
 						}
 					}
-					culture = { has_cultural_pillar = heritage_iberian }
+					culture ?= { has_cultural_pillar = heritage_iberian }
 					highest_held_title_tier = tier_duchy
 					has_government = clan_government
 				}
@@ -491,9 +491,9 @@ FR_du_Char = {
 				# 				has_government = feudal_government
 				# 				has_government = tribal_government
 				# 			}
-				# 			culture = { has_name_list = name_list_english }
-				# 			culture = { has_name_list = name_list_anglo_saxon }
-				# 			culture = { has_name_list = name_list_scottish }
+				# 			culture ?= { has_name_list = name_list_english }
+				# 			culture ?= { has_name_list = name_list_anglo_saxon }
+				# 			culture ?= { has_name_list = name_list_scottish }
 				# 		}
 				# 	}
 				# }
@@ -526,7 +526,7 @@ FR_du_Char = {
 						has_government = feudal_government
 						has_government = clan_government
 					}
-					culture = { has_cultural_pillar = heritage_iranian }
+					culture ?= { has_cultural_pillar = heritage_iranian }
 				}
 				primary_title = title:k_austria # archduke (Archiduc), archduchess (Archiduchesse)
 			}
@@ -618,8 +618,8 @@ FR_au_Char = {
 				AND = { # emperor (Empereur), emperor_female (Impératrice)
 					highest_held_title_tier = tier_empire
 					NOR = {
-						culture = { has_cultural_pillar = heritage_central_germanic } # Kaiser
-						culture = { has_name_list = name_list_greek } # Basileus
+						culture ?= { has_cultural_pillar = heritage_central_germanic } # Kaiser
+						culture ?= { has_name_list = name_list_greek } # Basileus
 						AND = { # emperor_feudal_male_altaic_group (Khagan)
 							OR = {
 								has_government = feudal_government
@@ -627,8 +627,8 @@ FR_au_Char = {
 								has_government = tribal_government
 							}
 							OR = {
-								culture = { has_cultural_pillar = heritage_mongolic }
-								culture = { has_cultural_pillar = heritage_turkic }
+								culture ?= { has_cultural_pillar = heritage_mongolic }
+								culture ?= { has_cultural_pillar = heritage_turkic }
 							}
 						}
 						has_government = tribal_government # emperor_tribal_male (Grand roi), emperor_tribal_female (Grande reine)
@@ -651,7 +651,7 @@ FR_au_Char = {
 				}
 				AND = { # king_feudal_male_uyghur (Idiqut), king_feudal_female_uyghur (Idiqut)
 					highest_held_title_tier = tier_kingdom
-					culture = { has_name_list = name_list_uyghur }
+					culture ?= { has_name_list = name_list_uyghur }
 					OR = {
 						has_government = feudal_government
 						has_government = clan_government
@@ -667,7 +667,7 @@ FR_au_Char = {
 									has_government = feudal_government
 									has_government = clan_government
 								}
-								culture = { has_name_list = name_list_turkish }
+								culture ?= { has_name_list = name_list_turkish }
 							}
 						}
 						AND = {
@@ -676,13 +676,13 @@ FR_au_Char = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
-							culture = { has_name_list = name_list_turkish }
+							culture ?= { has_name_list = name_list_turkish }
 						}
 					}
 				}
 				AND = { # duke_feudal_male_sogdian (Ikhshide)
 					is_female = no
-					culture = { has_name_list = name_list_sogdian }
+					culture ?= { has_name_list = name_list_sogdian }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -694,10 +694,10 @@ FR_au_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
+						top_liege ?= {
 							OR = {
-								culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-								culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+								culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+								culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 							}
 							OR = {
 								has_government = feudal_government
@@ -707,8 +707,8 @@ FR_au_Char = {
 						}
 					}
 					OR = {
-						culture = { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
-						culture = { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
+						culture ?= { has_cultural_pillar = heritage_berber } # duke_feudal_male_berber_group (Émir), duke_feudal_female_berber_group (Émiresse)
+						culture ?= { has_name_list = name_list_beja } # duke_feudal_male_beja (Émir), duke_feudal_female_beja (Émiresse)
 					}
 					highest_held_title_tier = tier_duchy
 					OR = {
@@ -722,15 +722,15 @@ FR_au_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_arabic }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_arabic }
 							OR = {
 								has_government = feudal_government
 								has_government = clan_government
 							}
 						}
 					}
-					culture = { has_cultural_pillar = heritage_arabic }
+					culture ?= { has_cultural_pillar = heritage_arabic }
 					highest_held_title_tier = tier_duchy
 					OR = {
 						has_government = feudal_government
@@ -742,12 +742,12 @@ FR_au_Char = {
 						limit = { 
 							exists = top_liege
 						}
-						top_liege = {
-							culture = { has_cultural_pillar = heritage_iberian }
+						top_liege ?= {
+							culture ?= { has_cultural_pillar = heritage_iberian }
 							has_government = clan_government
 						}
 					}
-					culture = { has_cultural_pillar = heritage_iberian }
+					culture ?= { has_cultural_pillar = heritage_iberian }
 					highest_held_title_tier = tier_duchy
 					has_government = clan_government
 				}
@@ -767,9 +767,9 @@ FR_au_Char = {
 				# 				has_government = feudal_government
 				# 				has_government = tribal_government
 				# 			}
-				# 			culture = { has_name_list = name_list_english }
-				# 			culture = { has_name_list = name_list_anglo_saxon }
-				# 			culture = { has_name_list = name_list_scottish }
+				# 			culture ?= { has_name_list = name_list_english }
+				# 			culture ?= { has_name_list = name_list_anglo_saxon }
+				# 			culture ?= { has_name_list = name_list_scottish }
 				# 		}
 				# 	}
 				# }
@@ -802,7 +802,7 @@ FR_au_Char = {
 						has_government = feudal_government
 						has_government = clan_government
 					}
-					culture = { has_cultural_pillar = heritage_iranian }
+					culture ?= { has_cultural_pillar = heritage_iranian }
 				}
 				primary_title = title:k_austria # archduke (Archiduc), archduchess (Archiduchesse)
 			}
