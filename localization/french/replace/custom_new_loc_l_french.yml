@@ -60,5 +60,10 @@
   CIRCUIT_CONCEPT_WITH_ARTICLE_NO_TOOLTIP: "du circuit"
   PROVINCE_CONCEPT_WITH_ARTICLE_NO_TOOLTIP: "de la province"
 
+  #### Complots
+
   # Parainner les guildes en XXX
   FR_Scheme_FullAction_merchant_support_guilds: "[ROOT.GetScheme.GetActionName] en [ROOT.GetScheme.GetTarget.GetNameNoTooltip]"
+
+  # Passer des biens en contrebande
+  FR_Scheme_FullAction_merchant_smuggle_goods: "[ROOT.GetScheme.GetActionName] au détriment de [ROOT.GetScheme.GetTarget.GetNameNoTooltip]"

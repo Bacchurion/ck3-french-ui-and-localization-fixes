@@ -13,6 +13,14 @@ FR_Scheme_FullAction = {
 		localization_key = FR_Scheme_FullAction_merchant_support_guilds
 	}
 
+	# Passer des biens en contrebande
+	text = {
+		trigger = {
+			scheme_type = merchant_smuggle_goods_trade_opportunity_scheme
+		}
+		localization_key = FR_Scheme_FullAction_merchant_smuggle_goods
+	}
+
     ################### END FIX
 
 	text = {
