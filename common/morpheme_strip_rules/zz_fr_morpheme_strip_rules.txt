@@ -1,0 +1,109 @@
+﻿# Masculin singulier d'un adjectif de culture à partir du féminin (nom de culture vanilla).
+# Usage : [Culture.GetNameNoTooltip|:fr_culture_masculin]
+# Les cas irréguliers (franque -> franc, sarde, khazare…) sont gérés par la custom loc
+# CultureAdjectiveMasculine, générée par tools/gen_culture_adjectives.py.
+# Après toute modification de ce fichier, relancer le script.
+fr_culture_masculin = {
+	seek_from = tail
+	# grecque -> grec
+	rule = {
+		match = { "e" }
+		match = { "u" }
+		match = { "q" }
+		match = { "c" }
+		strip = 3
+	}
+	# -enne / -onne : égyptienne -> égyptien, bretonne -> breton
+	rule = {
+		match = { "e" }
+		match = { "n" }
+		match = { "n" }
+		strip = 2
+	}
+	# -arde : lombarde -> lombard
+	rule = {
+		match = { "e" }
+		match = { "d" }
+		match = { "r" }
+		match = { "a" }
+		strip = 1
+	}
+	# -ande : allemande -> allemand, normande -> normand
+	rule = {
+		match = { "e" }
+		match = { "d" }
+		match = { "n" }
+		match = { "a" }
+		strip = 1
+	}
+	# -aise / -oise : irlandaise -> irlandais, finnoise -> finnois
+	rule = {
+		match = { "e" }
+		match = { "s" }
+		match = { "i" }
+		strip = 1
+	}
+	# -ane / -ine : catalane -> catalan, bédouine -> bédouin
+	rule = {
+		match = { "e" }
+		match = { "n" }
+		match = { "a" "i" }
+		strip = 1
+	}
+	# -ale / -ole / -ule : provençale -> provençal, mongole -> mongol, peule -> peul
+	rule = {
+		match = { "e" }
+		match = { "l" }
+		match = { "a" "o" "u" }
+		strip = 1
+	}
+	# -ire / -ure : bachkire -> bachkir, ouïghoure -> ouïghour
+	rule = {
+		match = { "e" }
+		match = { "r" }
+		match = { "i" "u" }
+		strip = 1
+	}
+	# -ize / -uze : kirghize -> kirghiz, oghouze -> oghouz
+	rule = {
+		match = { "e" }
+		match = { "z" }
+		match = { "i" "u" }
+		strip = 1
+	}
+	# -khe : kazakhe -> kazakh
+	rule = {
+		match = { "e" }
+		match = { "h" }
+		match = { "k" }
+		strip = 1
+	}
+	# -uke : karlouke -> karlouk
+	rule = {
+		match = { "e" }
+		match = { "k" }
+		match = { "u" }
+		strip = 1
+	}
+	# -üte : öngüte -> öngüt
+	rule = {
+		match = { "e" }
+		match = { "t" }
+		match = { "ü" }
+		strip = 1
+	}
+	# -oue : papoue -> papou
+	rule = {
+		match = { "e" }
+		match = { "u" }
+		match = { "o" }
+		strip = 1
+	}
+	# -ie : swahilie -> swahili
+	rule = {
+		match = { "e" }
+		match = { "i" }
+		strip = 1
+	}
+	# Aucune règle : chaîne inchangée (yéménite, russe, basque, bengali…)
+}

@@ -151,6 +151,23 @@
  # Le enclave religieuse -> l'enclave religieuse
  doctrine_parameter_clerical_function_temple_district_comfort_popular_opinion: "L’[GetDistrictType('temple_district').GetName|l] obtient un [building_need|El] pour la commodité la plus populaire de sa [culture|El], qui accorde de l’[popular_opinion|El]@popular_opinion_icon! lorsqu’il est satisfait"
 
+ # Adjectif masculin singulier pour les rites portant le nom d'une culture
+ d_culture_head_founder_christian_rite: "[Faith.GetReligion.GetNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_culture_head_founder_christian_rite_adj: "[Faith.GetReligion.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_culture_head_founder_christian_rite_adherent: "[Faith.GetReligion.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+
+ d_regional_christian_rite: "Rite [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_regional_christian_rite_adj: "[Faith.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_regional_christian_rite_adherent: "[Faith.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+
+ d_generic_rite: "[Faith.GetNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_generic_rite_adj: "[Faith.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_generic_rite_adherent: "[Faith.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+
+ d_dynamic_rite_0: "[Faith.GetNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_dynamic_rite_0_adj: "[Faith.GetNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+ d_dynamic_rite_0_adherent: "[Faith.GetAdherentNameNoTooltip] [Character.GetCulture.Custom('CultureAdjectiveMasculine')]"
+
  ################### République
 
  # De administration -> d'administration
