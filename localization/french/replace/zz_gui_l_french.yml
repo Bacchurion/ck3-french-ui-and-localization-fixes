@@ -47,6 +47,9 @@
 
  # de épices => des épices
  trade_good_spices_name_FR_De: "d’épices"  # spices
+
+ # Raccourcicement du texte
+ TRADE_ROUTE_PROFIT_HISTORY_EMPTY: "Deux mois d’historique sont nécessaires pour afficher ce graphique"
  ################### Contrats
 
  # Double "la" (contenu dans le nom de la route)
