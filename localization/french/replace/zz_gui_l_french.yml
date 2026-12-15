@@ -55,7 +55,7 @@
  build_category_connections_desc: "Il y a toujours plus à apprendre pour le commerce concernant [TaskContract.MakeScope.Var('task_contract_trade_category').TradeGoodCategoryType.GetName], et notre production de [TaskContract.MakeScope.Var('task_contract_trade_good').TradeGoodType.GetName] est passée dans de nombreuses mains sur le [TaskContract.MakeScope.Var('task_contract_market').TradeMarket.GetName|l]."
  
  # Première personne + reformulation
- ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'obtiendrez','obtiendra')] des [tolls|El] [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! sur le [TRADE_MARKET.GetName|l] jusqu’au #V $END_DATE$#!"
+ ADD_TOLL_EXCEPTION_EFFECT: "[TARGET_CHARACTER.Custom('FR_le_Char_U_P')|U][TARGET_CHARACTER.GetUIName|U] [Select_CString(TARGET_CHARACTER.IsLocalPlayer,'obtiendrez','obtiendra')] des [tolls|El] [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! sur le [TRADE_MARKET.GetName|l] pendant #V $DURATION$#!"
  ADD_TOLL_EXCEPTION_EFFECT_FIRST: "Vous obtiendrez des [tolls|El] [TOLL_LEVEL.GetName] #weak ([TOLL_LEVEL.GetRouteOwnerTollRate|N%0])#! sur le [TRADE_MARKET.GetName|l]"
 
  ################### Contrat vassalique
@@ -183,7 +183,7 @@
  THEY_GET_ELDER: "[TARGET_CHARACTER.Custom('FR_le_Char_U_Pi')|U][TARGET_CHARACTER.GetShortUIName|U] [TARGET_CHARACTER.LocalPlayerString( 'devenez l’', 'devient l’')][Concept('elder',Select_CString(TARGET_CHARACTER.IsFemale,'aînée','aîné'))|E][CHARACTER.LocalPlayerString( '', 'Loc_FR_du_GetShortUIName' )]"
 
  # Prise en compte 2e personne pluriel
- commission_merchant_interaction_tt: "[commissioned_merchant.Custom('FR_le_Char_U_Pi')|U][commissioned_merchant.GetShortUIName|U] [commissioned_merchant.LocalPlayerString('créerez', 'créera')] une [commission_route|El] apportant [target.GetNameWithIcon] sur le [trade_market.GetName|l] pendant #V 10 ans#!"
+ commission_merchant_interaction_tt: "[commissioned_merchant.Custom('FR_le_Char_U_Pi')|U][commissioned_merchant.GetShortUIName|U] [commissioned_merchant.LocalPlayerString('créerez', 'créera')] une [commission_route|El] apportant [target.GetNameWithIcon] sur le [trade_market.GetName|l]"
  add_trade_good_price_modifier_recipient_character: "[CHARACTER.Custom('FR_le_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] [CHARACTER.LocalPlayerString( 'obtenez', 'obtient')]"
 
  # Fix resolution variable $hunt_fame$ et $hunt_prestige$
