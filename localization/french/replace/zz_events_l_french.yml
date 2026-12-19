@@ -58,3 +58,7 @@
 
  # Retrait déterminant de la localité (que l'on ne peut déterminer à ce stade)
  stewardship_domain.5031.desc: "[county.GetName] traverse une période difficile. Les rapports qui arrivent les uns après les autres détaillent l’état désastreux des affaires dans la région, et les paysans ont commencé à parler de solutions #EMP de remplacement#!..."
+
+ # Mon <artéfact> -> <artéfact>. Évite les "mon La défense de sanglier"
+ pilgrimage.6840.a: "« S’il vous plaît, rendez [blessed_artifact.GetNameNoTooltip] plus pieux ! »"
+ pilgrimage.6840.b: "« Que tout le monde voie la renommée de [blessed_artifact.GetNameNoTooltip] ! »"
