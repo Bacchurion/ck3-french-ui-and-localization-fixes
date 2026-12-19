@@ -1,5 +1,7 @@
 ﻿is_prince_or_princess = {
     primary_title.tier < tier_kingdom
+    # Un consort prend le titre de son conjoint régnant, pas la flavor ruler_child
+    NOT = { any_spouse = { holds_landed_title = yes } }
     any_parent = {
         even_if_dead = yes
         parent_gives_ruler_child_flavor = yes

@@ -349,7 +349,6 @@ title_is_caliph = {
 }
 
 title_is_emir = {
-    is_female = no
     highest_held_title_tier = tier_duchy
     
     holds_landed_title = yes
@@ -398,6 +397,39 @@ title_is_emir = {
         AND = {
             culture ?= { has_cultural_pillar = heritage_iberian }
             has_government = clan_government
+        }
+        # duke_feudal_*_andalusian_independent (prio 60) : musulman indépendant, toute culture
+        AND = {
+            is_independent_ruler = yes
+            religion = religion:islam_religion
+            OR = {
+                has_government = feudal_government
+                has_government = clan_government
+                has_government = administrative_government
+            }
+            OR = {
+                primary_title = title:d_cordoba
+                primary_title = title:d_granada
+                primary_title = title:d_sevilla
+                primary_title = title:d_toledo
+                primary_title = title:d_beja
+                primary_title = title:d_badajoz
+                primary_title = title:d_algarve
+                primary_title = title:d_valencia
+                primary_title = title:d_mallorca
+                primary_title = title:d_murcia
+                primary_title = title:d_castilla
+                primary_title = title:d_cantabria
+                primary_title = title:d_aragon
+                primary_title = title:d_barcelona
+                primary_title = title:d_navarra
+                primary_title = title:d_viscaya
+                primary_title = title:d_leon
+                primary_title = title:d_asturias
+                primary_title = title:d_galicia
+                primary_title = title:d_porto
+                primary_title = title:d_coimbra
+            }
         }
     }
 }
