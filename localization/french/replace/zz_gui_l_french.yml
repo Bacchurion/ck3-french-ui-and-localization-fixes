@@ -148,6 +148,9 @@
  # Fix mise en forme
  RITE_VIEW_THEIR_VIEW: "Ils nous considèrent comme #medium [Rite.GetRelationNameTo( GetPlayer.GetRite )|l]#L #V #medium s#!#!#!#!"
 
+ # Le enclave religieuse -> l'enclave religieuse
+ doctrine_parameter_clerical_function_temple_district_comfort_popular_opinion: "L’[GetDistrictType('temple_district').GetName|l] obtient un [building_need|El] pour la commodité la plus populaire de sa [culture|El], qui accorde de l’[popular_opinion|El]@popular_opinion_icon! lorsqu’il est satisfait"
+
  ################### République
 
  # De administration -> d'administration
