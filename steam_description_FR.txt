@@ -79,6 +79,7 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] Contrats vassaliques : ajout d'un "pas" manquans dans le warning si vous n'êtes pas le seigneur lige
 [*] Contrats commerciaux : reformulation des gain/perte des droits de marché dans les effets
 [*] Correction de "au Papauté" => "au Pape" ou "à la Papauté" selon les cas (interface, décisions)
+[*] Déclaration de guerre : fix d'un mauvais scope avec le casus belli de libération de comté pour les républiques
 [*] Interaction "Modification de l’administration" : déterminant dynamique ("la province", "le circuit")
 [*] Intrigue : fix du nom du complot de parrainage des guildes
 [*] Intrigue : fix du nom du complot de contrebande

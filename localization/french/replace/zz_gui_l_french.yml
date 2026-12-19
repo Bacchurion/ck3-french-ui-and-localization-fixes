@@ -93,6 +93,10 @@
  OTHER_ARMY: "[Army.GetTypeName] "
  UNIT_TYPE_MY: ""
 
+ # Casus belli libération comté des républiques : fix scope
+ trade_league_commune_cb_victory_desc_attacker: "Le [county|El] disputé a été pris [defender.Custom('FR_au_Char_U_Pi')][defender.GetShortUIName] et ses habitants proclament une commune sous l’égide d'un [patrician|El] local. La nouvelle [republic|El] entre dans votre [trade_league|El]."
+
+
  ################### Interactions
 
  admin_liege_modify_vassal_contract_interaction: "Modifier l’administration [GetPlayer.Custom('GetProvinceConceptWithArticleNoTooltip')]"
