@@ -106,6 +106,7 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 
 [h2]Notifications[/h2]
 [list]
+[*] File d'attente de construction : fix mauvais genre du nom des bâtiments
 [*] Étudier le rite : correction du texte pour gérer le cas de la 3e personne du singulier
 [*] Innovation de la route de la soie : correction du texte de notification pour l'assimilation des idées venues d’Orient
 [*] Ordre monastique fondé : inversion du nom et de l'adjectif dans le titre affiché
