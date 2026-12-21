@@ -34,6 +34,8 @@ title_is_archbishop = {
     }
 
     title_is_cardinal = no
+    # Exception patriarcale de GetActualBishopTitle (prioritaire sur archevêque)
+    title_is_patriarch_special = no
 
     fr_is_antipope_trigger = no
     NOT = { religious_head_or_challenger ?= this }
@@ -138,6 +140,7 @@ title_is_prince_or_duke_archbishop = {
 }
 
 # Exception aux règles normales, suit clerical_region_duchy_patriarchate
+# + exception « Patriarch » de GetActualBishopTitle (titre principal ou celui du suzerain)
 title_is_patriarch_special = {
     #highest_held_title_tier = tier_kingdom
     has_government = ecclesiastical_government
@@ -148,6 +151,10 @@ title_is_patriarch_special = {
         has_title = title:d_et_aquileia
         has_title = title:d_et_armenia
         has_title = title:d_et_jerusalem
+        liege.primary_title ?= title:d_et_alexandria
+        liege.primary_title ?= title:d_et_antioch
+        liege.primary_title ?= title:d_et_aquileia
+        liege.primary_title ?= title:d_et_jerusalem
     }
 }
 
