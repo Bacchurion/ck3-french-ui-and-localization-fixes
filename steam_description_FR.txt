@@ -100,6 +100,7 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] [b]pam_the_christian_church.*[/b] : fix de toutes les occurences de "l'Chrétienté" en "la Chrétienté"
 [*] [b]"Pèlerinage : Bénédictions matérielles"[/b] : suppression du déterminant "mon" devant le nom de l'artéfact pour éviter de mégenrer certains artéfacts (le français est une langue merveilleuse)
 [*] [b]"Un serment historique"[/b] : fix des libelles tronqués des serments "Subvenir aux besoins des pauvres", "Subvenir aux besoins des fidèles" et "Devenir le meilleur chasseur"
+[*] [b]"Une astuce à moitié prix"[/b] : fix du texte de glossaire en erreur à cause d'un texte dynamique
 [*] [b]"Une conclusion prématurée"[/b] : fix du texte de l'évènement qui ne s'affiche que partiellement si l'hôte d'une chasse meurt pendant celle-ci
 [*] [b]"Une opportunité manquée"[/b] : Le "La" du nom de la route commerciale ne s'affiche plus en doublon
 [/list]
