@@ -21,6 +21,7 @@ use_gendered_loc = {
         title_is_tenno = yes
         title_is_samrat = yes
         title_is_patriarch_special = yes
+        title_is_metropolitan = yes # Métropolitain / Patriarche orthodoxe (chapelain)
         any_spouse = { title_is_samrat = yes }
         has_character_flag = devaraja_flag
         title_is_hwangje = yes

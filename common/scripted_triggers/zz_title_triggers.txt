@@ -519,6 +519,30 @@ title_is_gonfaloniere = {
     culture ?= { has_cultural_pillar = heritage_latin }
 }
 
+# Métropolitain / Patriarche orthodoxe (chapelain) : branches de GetActualBishopTitle
+# prioritaires sur Episcopus (councillor_court_chaplain_orthodox_clerical_region[_holy_site])
+title_is_metropolitan = {
+    OR = {
+        faith = faith:orthodox
+        rite ?= { rite_has_doctrine = special_doctrine_is_eastern_christian_faith }
+    }
+    has_council_position = councillor_court_chaplain
+    OR = {
+        primary_title ?= {
+            tier = tier_duchy
+            has_clerical_region = yes
+        }
+        any_held_title = {
+            tier = tier_duchy
+            has_clerical_region = yes
+        }
+        liege.primary_title ?= {
+            tier = tier_duchy
+            has_clerical_region = yes
+        }
+    }
+}
+
 title_is_episcopus = {
     OR = {
         faith = faith:orthodox
@@ -526,6 +550,7 @@ title_is_episcopus = {
     }
     has_council_position = councillor_court_chaplain
     liege ?= { highest_held_title_tier >= tier_duchy }
+    title_is_metropolitan = no
 }
 
 title_is_chanoinesse = {
