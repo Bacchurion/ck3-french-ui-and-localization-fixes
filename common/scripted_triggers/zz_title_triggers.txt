@@ -360,7 +360,7 @@ title_is_emir = {
     highest_held_title_tier = tier_duchy
     
     holds_landed_title = yes
-    NOT = { joined_faction.faction_leader = this }
+    is_faction_leader = no
     title_has_khorezmshah_flavor = no
     title_has_independent_iranian_duke_flavor = no
 

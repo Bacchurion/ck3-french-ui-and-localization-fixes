@@ -148,5 +148,12 @@ is_empress_mother = {
 
 # Chef
 is_faction_leader = {
-    joined_faction.faction_leader = this
+    OR = {
+        is_leading_faction_type = peasant_faction
+        is_leading_faction_type = populist_faction
+        is_leading_faction_type = escalated_peasant_faction
+        is_leading_faction_type = nomadic_faction
+        is_leading_faction_type = republic_popular_faction
+        is_leading_faction_type = burgher_autonomy_faction
+    }
 }
