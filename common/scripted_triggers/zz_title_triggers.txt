@@ -234,6 +234,7 @@ title_is_emperor_default = {
         title_is_samrat = yes
         title_is_hwangje = yes
         title_is_caliph = yes
+        title_is_malik = yes
         tgp_is_any_minister = yes
         has_character_flag = devaraja_flag
         has_title = title:k_chrysanthemum_throne
@@ -352,6 +353,31 @@ title_is_caliph = {
             has_title = title:d_sunni
             has_title = title:d_shiite
             has_title = title:h_dar_al_islam
+        }
+    }
+}
+
+# Malik al-muazzam / Malika al-muazzama
+title_is_malik = {
+    highest_held_title_tier = tier_empire
+    OR = {
+        # emperor_feudal_*_arabic_group
+        AND = {
+            culture ?= { has_cultural_pillar = heritage_arabic }
+            OR = {
+                has_government = feudal_government
+                has_government = clan_government
+                has_government = tribal_government
+                has_government = administrative_government
+            }
+        }
+        # emperor_islamic_clan_* : loc = $emperor_feudal_male_arabic_group$
+        AND = {
+            religion = religion:islam_religion
+            OR = {
+                has_government = clan_government
+                has_government = administrative_government
+            }
         }
     }
 }

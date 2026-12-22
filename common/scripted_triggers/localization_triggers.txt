@@ -27,6 +27,8 @@ use_gendered_loc = {
         title_is_hwangje = yes
         any_spouse = { title_is_hwangje = yes }
         title_is_caliph = yes
+        title_is_malik = yes
+        any_spouse = { title_is_malik = yes }
         has_trait = saint
         title_is_gonfaloniere = yes
         title_is_chanoinesse = yes
