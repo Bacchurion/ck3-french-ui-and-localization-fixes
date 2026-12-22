@@ -105,7 +105,6 @@
  # Création de ligue : prise en compte du cas où ce n'est pas *notre* ligue
  invite_to_trade_league_interaction_join_tooltip: "[recipient.GetPrimaryTitle.GetName|U] rejoindra la [trade_league|El] en tant que membre"
  invite_to_trade_league_interaction_form_tooltip: "[league_creator.Custom('FR_le_Char_U_Pi')|U][league_creator.GetShortUIName|U] [league_creator.LocalPlayerString('formerez', 'formera')] une [trade_league|El] et [league_creator.LocalPlayerString('serez', 'sera')] à sa tête"
-
  ################### Intrigue
 
  # Fix mot fantoche

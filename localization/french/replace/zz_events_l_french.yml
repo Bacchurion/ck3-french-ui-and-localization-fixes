@@ -65,3 +65,6 @@
 
  # Correction du format glossaire + texte dynamique
  gdp_trade_good_flavor.1050.desc: "Dans l’une des ruelles de [tgf_source_county.GetNameNoTier], je me retrouve nez à nez avec [tgf_smuggler.GetFirstName], un[tgf_smuggler.Custom('FR_E')] [Glossary(Select_CString(tgf_smuggler.IsFemale,'contrebandière','contrebandier'), 'TGF_SMUGGLER_GLOSS' )] réputé[tgf_smuggler.Custom('FR_E')] insaisissable. [tgf_smuggler.Custom('FR_IlElle')|U] me propose une astuce toute simple pour faire passer [tgf_good.Custom('FR_Du_GetTradeGood')] sous le nez des baillis [tgf_market_holder.Custom('FR_du_Char_Pi')][tgf_market_holder.GetTitledFirstName]. [tgf_smuggler.Custom('FR_IlElle')|U] me dit que ça a déjà marché pour [tgf_smuggler.Custom('FR_LuiElle')].\n\n« En supprimant [tgf_market_holder.Custom('FR_le_Char_L')][tgf_market_holder.GetTitleAsNameNoTooltip|l], vous vous retrouverez à payer beaucoup moins pour [tgf_good.Custom('FR_Du_GetTradeGood')] », affirme-t-[tgf_smuggler.Custom('FR_IlElle')] avec l’assurance de quelqu’un qui sait de quoi [tgf_smuggler.Custom('FR_IlElle')] parle."
+
+ # Accord du possessif sur le nom de relation. Évite les "mon pauvre connaissance"
+ health.2201.t: "[SCOPE.Custom('EventTitleDisease')] : m[ROOT.GetCharacter.Custom2('FR_RelationToMeShort_OnA', SCOPE.sC('sick_character'))] est malade"

@@ -95,6 +95,7 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] [b]bp2_yearly_8040_confess_crush[/b] : fix du scope pour l'affichage correct des amants/amantes
 [*] [b]"Concurrent commun"[/b] : reformulation du texte
 [*] [b]"Derniers sacrements"[/b] : reformulation d'une phrase maladroite pour la confession d'une liaison
+[*] [b]health.2201[/b] : fix de la relation entre le personnage et la personne malade mal pris en compte
 [*] [b]"Mon amant.e immonde"[/b] : fix du scope dans la première option
 [*] [b]"Notre position sur XXX"[/b] : fix de la clé de relation manquante ("m <nom>" => "mon vassal <nom>" / "ma vassale <nom>")
 [*] [b]pam_the_christian_church.*[/b] : fix de toutes les occurences de "l'Chrétienté" en "la Chrétienté"
