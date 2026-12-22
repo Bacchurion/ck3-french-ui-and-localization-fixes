@@ -87,6 +87,7 @@ Sans cela, on observe des "le fête", "au Examen de la capitale", etc
 [*] Ligues commerciales : La 3e personne du pluriel est correctement gérée dans les effets de l'interaction de Former une ligue commerciale
 [*] Principes : Reformulation d'un effet du principe Adaptabilité pour plus de clarté
 [*] Religions : Le texte d'attitude envers les rites est correctement mis en forme et n'est plus tronqué
+[*] Rites : les rites portant le nom d'une culture sont bien localisés au masculin ("Christianisme polonais" et non plus "Christianisme polonaise" par exemple)
 [/list]
 
 [h2]Événements[/h2]
