@@ -19,7 +19,7 @@ msg_scheme_abandoned_desc: "Le complot $SCHEME_NAME|Vl$ contre [CHARACTER.Custom
 msg_build_queue_item_invalidated_desc: "La construction en attente de [BUILDING_TYPE.GetName] en [HOLDING.GetName] est devenue invalide"
 msg_domicile_build_queue_item_invalidated_desc: "La construction en attente de [DOMICILE_BUILDING_TYPE.GetName] en [DOMICILE.GetName] n’est plus valable"
 msg_build_queue_item_started_desc: "La construction en attente de [BUILDING_TYPE.GetName] en [HOLDING.GetName] a commencé"
-msg_build_queue_item_started_desc: "La construction en attente de [BUILDING_TYPE.GetName] en [HOLDING.GetName] a commencé"
+msg_domicile_build_queue_item_started_desc: "La construction en attente de [BUILDING_TYPE.GetName] en [HOLDING.GetName] a commencé"
 
 ################### Toast
 
